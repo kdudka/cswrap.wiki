@@ -1,0 +1,1 @@
+The upstream wiki of `cswrap` has been moved to: https://github.com/csutils/cswrap/wiki
